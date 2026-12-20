@@ -8,6 +8,17 @@ Building practical tools at the intersection of **medical imaging, research, AI,
 
 [ORCID: 0000-0001-7516-5369](https://orcid.org/0000-0001-7516-5369) · Seongnam, Korea
 
+## 최근 활동 · Recent Activity
+
+- **2026.12.19 · Ralphthon 2위 (Excellence Award)**  
+  이대서울병원(Ewha Womans University Seoul Hospital)이 주최한 Ralphthon에 Team RND(Radiologist · Nurse · Developer)로 Sujung Lee, RN과 함께 참가해, JKMS 형식의 원고까지 만들어 내는 자율 연구 파이프라인으로 2위에 올랐습니다.
+- **2026.11.21–22 · HKCRASM2026 초청 연자 · 라운드테이블 패널**  
+  Hong Kong College of Radiologists 제34차 연례 학술대회(HKCRASM2026)에서 ‘Vibe Coding and Agentic AI as a Radiologist’를 주제로 초청 강연을 하고 라운드테이블 패널로 참여했습니다. 한국–홍콩 인터벤션 합동 세션에는 대한영상의학회(KSR) 대표로 참석했습니다.
+- **2026.11–12 · 전립선 MRI 판독 도구 · Researcher Knowledge Graph 업데이트**  
+  전립선 MRI 구조화 판독 도구에 whole gland 선택과 세션 한정 저장을 추가했고, Researcher Knowledge Graph의 3D 타임라인을 Publication Explorer로 바꿨습니다. · [PIRADSreport](https://github.com/hwangsi/PIRADSreport) · [researcher-kg](https://github.com/hwangsi/researcher-kg)
+- **2026 · Orca · Hermes 멀티 디바이스 에이전트 환경**  
+  여러 기기에 걸쳐 Orca와 Hermes 에이전트를 함께 운용하면서 개발과 업무 자동화를 진행하고 있습니다.
+
 ## [프로젝트 대시보드 · Project Dashboard ↗](https://hwangsi.github.io/project-overview.html)
 
 분야별 프로젝트를 한눈에 살펴보고, 분야 필터와 2026년 커밋 활동을 확인할 수 있습니다.
@@ -22,8 +33,8 @@ Building practical tools at the intersection of **medical imaging, research, AI,
 | 프로젝트 | 어떤 일을 하나요? | 이용하기 |
 |---|---|---|
 | [**HwangViewer**](https://github.com/hwangsi/dicom-viewer) | 강의 자료 제작을 위한 DICOM 뷰어. 다중 패널, 영상 정렬과 확대, 화면 캡처·클립보드 복사를 지원합니다. | [사용 방법](https://github.com/hwangsi/dicom-viewer#readme) |
-| [**전립선 MRI 구조화 판독**](https://github.com/hwangsi/PIRADSreport) | PI-RADS v2.1 38구역 지도로 병변 위치를 선택하고, 전립선 용적·PSAD와 구조화 보고서를 작성하는 단일 HTML 도구입니다. | [사용 방법](https://github.com/hwangsi/PIRADSreport#readme) |
-| [**Researcher Knowledge Graph**](https://github.com/hwangsi/researcher-kg) | 논문 연혁, 공동연구자 네트워크, 연구 주제의 변화를 OpenAlex·ORCID·PubMed 자료로 탐색합니다. | [실행하기](https://hwangsi.github.io/researcher-kg/) |
+| [**전립선 MRI 구조화 판독**](https://github.com/hwangsi/PIRADSreport) | PI-RADS v2.1 38구역 지도나 whole gland 선택으로 병변 위치를 지정하고, 전립선 용적·PSAD와 구조화 보고서를 작성하는 단일 HTML 도구입니다. | [사용 방법](https://github.com/hwangsi/PIRADSreport#readme) |
+| [**Researcher Knowledge Graph**](https://github.com/hwangsi/researcher-kg) | 논문 연혁, 공동연구자 네트워크, 연구 주제의 변화를 OpenAlex·ORCID·PubMed 자료로 탐색하고, Publication Explorer의 2D·3D 보기로 논문을 살펴봅니다. | [실행하기](https://hwangsi.github.io/researcher-kg/) |
 | [**Abstract Searcher**](https://github.com/hwangsi/Abstract-searchme) | 학회 프로그램 PDF에서 이름·소속으로 내 세션을 찾고, 일정 내보내기와 세션 알림을 설정합니다. | [실행하기](https://abstract-searcher.vercel.app) |
 | [**영상검사 중복·재촬영**](https://github.com/hwangsi/ksr_repeat_imaging) | 영상검사 중복·재촬영에 관한 통계, 연구 자료와 정책 제안을 정리한 대한영상의학회 관련 프로젝트입니다. | [실행하기](https://ksr-repeat-imaging.vercel.app) |
 | [**대한민국 암등록통계**](https://github.com/hwangsi/CRO_lecture) | KOSIS 암등록통계로 암종별 발생, 연도 추이와 성별 차이를 비교하는 대시보드입니다. | [실행하기](https://hwangsi.github.io/CRO_lecture/) |
@@ -35,7 +46,7 @@ Building practical tools at the intersection of **medical imaging, research, AI,
 | 저장소 | 설명 | 형태 |
 |---|---|---|
 | [dicom-viewer](https://github.com/hwangsi/dicom-viewer) | 강의 자료 제작을 위한 DICOM 뷰어. 다중 패널, 영상 정렬과 확대, 화면 캡처·클립보드 복사를 지원합니다. | Windows 앱 |
-| [PIRADSreport](https://github.com/hwangsi/PIRADSreport) | PI-RADS v2.1 38구역 지도로 병변 위치를 선택하고, 전립선 용적·PSAD와 구조화 보고서를 작성하는 단일 HTML 도구입니다. | 브라우저 파일 |
+| [PIRADSreport](https://github.com/hwangsi/PIRADSreport) | PI-RADS v2.1 38구역 지도나 whole gland 선택으로 병변 위치를 지정하고, 전립선 용적·PSAD와 구조화 보고서를 작성하는 단일 HTML 도구입니다. | 브라우저 파일 |
 | [ProstateMRICalculator](https://github.com/hwangsi/ProstateMRICalculator) | MRI 영상의 측정값을 기기 내 OCR로 읽고 타원체 공식으로 전립선 용적을 계산하는 Android 앱입니다. | Android 앱 |
 | [adrenalMRCalc](https://github.com/hwangsi/adrenalMRCalc) | 동위상·역위상 신호강도로 Signal Intensity Index(SII)를 계산하는 간단한 브라우저 도구입니다. | 브라우저 파일 |
 | [PACSFollowup](https://github.com/hwangsi/PACSFollowup) | PACS 화면 OCR, 음성 입력과 Google Sheets 연동을 활용하는 영상검사 추적 기록용 Android 개발 데모입니다. | Android 데모 |
@@ -44,7 +55,7 @@ Building practical tools at the intersection of **medical imaging, research, AI,
 
 | 저장소 | 설명 | 형태 |
 |---|---|---|
-| [researcher-kg](https://github.com/hwangsi/researcher-kg) | 논문 연혁, 공동연구자 네트워크, 연구 주제의 변화를 OpenAlex·ORCID·PubMed 자료로 탐색합니다. | 웹앱 · [실행](https://hwangsi.github.io/researcher-kg/) |
+| [researcher-kg](https://github.com/hwangsi/researcher-kg) | 논문 연혁, 공동연구자 네트워크, 연구 주제의 변화를 OpenAlex·ORCID·PubMed 자료로 탐색하고, Publication Explorer의 2D·3D 보기로 논문을 살펴봅니다. | 웹앱 · [실행](https://hwangsi.github.io/researcher-kg/) |
 | [Abstract-searchme](https://github.com/hwangsi/Abstract-searchme) | 학회 프로그램 PDF에서 이름·소속으로 내 세션을 찾고, 일정 내보내기와 세션 알림을 설정합니다. | 웹·데스크톱 · [실행](https://abstract-searcher.vercel.app) |
 | [fame_outcome_followup](https://github.com/hwangsi/fame_outcome_followup) | 과거 언론이 선정한 차세대 리더의 이후 경로를 T+10·T+20 시점과 생애 최고 성과로 나누어 추적하는 연구입니다. | 연구 데이터 |
 
@@ -98,4 +109,4 @@ Building practical tools at the intersection of **medical imaging, research, AI,
 ---
 
 [전체 카탈로그](https://hwangsi.github.io/) · [Repositories](https://github.com/hwangsi?tab=repositories)  
-공개 저장소 기준: 2026-10-29. 각 도구의 설치 방법과 사용 범위는 해당 README를 확인해 주세요.
+공개 저장소 기준: 2026-12-20. 각 도구의 설치 방법과 사용 범위는 해당 README를 확인해 주세요.
