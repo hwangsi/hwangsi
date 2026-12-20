@@ -11,7 +11,7 @@ Building practical tools at the intersection of **medical imaging, research, AI,
 ## 최근 활동 · Recent Activity
 
 - **2026.12.19 · Ralphthon 2위 (Excellence Award)**  
-  이대서울병원(Ewha Womans University Seoul Hospital)이 주최한 Ralphthon에 Team RND(Radiologist · Nurse · Developer)로 Sujung Lee, RN과 함께 참가해, JKMS 형식의 원고까지 만들어 내는 자율 연구 파이프라인으로 2위에 올랐습니다.
+  이대서울병원(Ewha Womans University Seoul Hospital)이 주최한 Ralphthon에 Team RND(Radiologist · Nurse · Developer)로 이수정 간호사와 함께 참가해, JKMS 형식의 원고까지 만들어 내는 자율 연구 파이프라인으로 2위에 올랐습니다.
 - **2026.11.21–22 · HKCRASM2026 초청 연자 · 라운드테이블 패널**  
   Hong Kong College of Radiologists 제34차 연례 학술대회(HKCRASM2026)에서 ‘Vibe Coding and Agentic AI as a Radiologist’를 주제로 초청 강연을 하고 라운드테이블 패널로 참여했습니다. 한국–홍콩 인터벤션 합동 세션에는 대한영상의학회(KSR) 대표로 참석했습니다.
 - **2026.11–12 · 전립선 MRI 판독 도구 · Researcher Knowledge Graph 업데이트**  
