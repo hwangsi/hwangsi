@@ -32,7 +32,7 @@ Building practical tools at the intersection of **medical imaging, research, AI,
 
 | 프로젝트 | 어떤 일을 하나요? | 이용하기 |
 |---|---|---|
-| [**HwangViewer**](https://github.com/hwangsi/dicom-viewer) | 강의 자료 제작을 위한 DICOM 뷰어. 다중 패널, 영상 정렬과 확대, 화면 캡처·클립보드 복사를 지원합니다. | [사용 방법](https://github.com/hwangsi/dicom-viewer#readme) |
+| [**HwangViewer**](https://github.com/hwangsi/hwangviewer) | 강의 자료 제작을 위한 DICOM 뷰어. 다중 패널, 영상 정렬과 확대, 화면 캡처·클립보드 복사를 지원합니다. | [사용 방법](https://github.com/hwangsi/hwangviewer#readme) |
 | [**전립선 MRI 구조화 판독**](https://github.com/hwangsi/PIRADSreport) | PI-RADS v2.1 38구역 지도나 whole gland 선택으로 병변 위치를 지정하고, 전립선 용적·PSAD와 구조화 보고서를 작성하는 단일 HTML 도구입니다. | [사용 방법](https://github.com/hwangsi/PIRADSreport#readme) |
 | [**Researcher Knowledge Graph**](https://github.com/hwangsi/researcher-kg) | 논문 연혁, 공동연구자 네트워크, 연구 주제의 변화를 OpenAlex·ORCID·PubMed 자료로 탐색하고, Publication Explorer의 2D·3D 보기로 논문을 살펴봅니다. | [실행하기](https://hwangsi.github.io/researcher-kg/) |
 | [**Abstract Searcher**](https://github.com/hwangsi/Abstract-searchme) | 학회 프로그램 PDF에서 이름·소속으로 내 세션을 찾고, 일정 내보내기와 세션 알림을 설정합니다. | [실행하기](https://abstract-searcher.vercel.app) |
@@ -45,7 +45,7 @@ Building practical tools at the intersection of **medical imaging, research, AI,
 
 | 저장소 | 설명 | 형태 |
 |---|---|---|
-| [dicom-viewer](https://github.com/hwangsi/dicom-viewer) | 강의 자료 제작을 위한 DICOM 뷰어. 다중 패널, 영상 정렬과 확대, 화면 캡처·클립보드 복사를 지원합니다. | Windows 앱 |
+| [hwangviewer](https://github.com/hwangsi/hwangviewer) | 강의 자료 제작을 위한 DICOM 뷰어. 다중 패널, 영상 정렬과 확대, 화면 캡처·클립보드 복사를 지원합니다. | Windows 앱 |
 | [PIRADSreport](https://github.com/hwangsi/PIRADSreport) | PI-RADS v2.1 38구역 지도나 whole gland 선택으로 병변 위치를 지정하고, 전립선 용적·PSAD와 구조화 보고서를 작성하는 단일 HTML 도구입니다. | 브라우저 파일 |
 | [ProstateMRICalculator](https://github.com/hwangsi/ProstateMRICalculator) | MRI 영상의 측정값을 기기 내 OCR로 읽고 타원체 공식으로 전립선 용적을 계산하는 Android 앱입니다. | Android 앱 |
 | [adrenalMRCalc](https://github.com/hwangsi/adrenalMRCalc) | 동위상·역위상 신호강도로 Signal Intensity Index(SII)를 계산하는 간단한 브라우저 도구입니다. | 브라우저 파일 |
